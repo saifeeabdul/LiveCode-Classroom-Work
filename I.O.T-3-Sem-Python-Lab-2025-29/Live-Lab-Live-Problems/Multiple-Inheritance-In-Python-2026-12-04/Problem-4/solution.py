@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 4 (Employee Information System)
 # Score: 1/1 (6/6 Test Cases Passed)
-# Synced: Friday, December 4, 2026 at 10:08 AM
+# Synced: Friday, December 4, 2026 at 10:10 AM
 
 # Write your Python solution below
 class Personalinfo:
