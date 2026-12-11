@@ -3,23 +3,33 @@
 # Category: Live Lab Problems
 # Question: Problem 2 (Shape Area & Color (Combining Independent Features))
 # Score: 1/1 (5/5 Test Cases Passed)
-# Synced: Friday, December 11, 2026 at 9:34 AM
+# Synced: Friday, December 11, 2026 at 9:48 AM
 
 # Write your Python solution below
 class Shape:
-    def describe(self,name):
-        print(f"this is {name}")
+    def __init__(self,name):
+        self.name = name
+    def describe(self):
+        print(f"this is {self.name}")
 class Rectangle(Shape):
-    def area(self,width,height):
-        print(f"Area: {width} * {height} = {width*height}")
+    def __init__(self,name,width,height):
+        super().__init__(name)
+        self.width = width
+        self.height = height
+    def area(self):
+        print(f"Area: {self.width} * {self.height} = {self.width*self.height}")
 class Color:
-    def get_color(self,color):
-        print(f"The color is {color}")
+    def __init__(self,color):
+        self.color = color
+    def get_color(self):
+        print(f"The color is {self.color}")
 class ColoredRectangle(Rectangle,Color):
-    pass
-obj1 = ColoredRectangle()
-obj1.describe("Rectangle")
-obj1.area(10,15)
-obj1.get_color("Black")
+    def __init__(self,name,width,height,color):
+        Rectangle.__init__(self,name,width,height)
+        Color.__init__(self,color)
+obj1 = ColoredRectangle("Rectangle",10,15,"Black")
+obj1.describe()
+obj1.area()
+obj1.get_color()
 
     
