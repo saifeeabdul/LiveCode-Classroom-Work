@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 1 (Safe Division (ZeroDivisionError))
 # Score: 1/1 (4/4 Test Cases Passed)
-# Synced: Friday, December 18, 2026 at 9:20 AM
+# Synced: Friday, December 18, 2026 at 9:27 AM
 
 # Write your Python solution below
 num1 = int(input("Enter num1:"))
